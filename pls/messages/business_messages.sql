@@ -17,7 +17,7 @@ insert into business_messages (
 )
 values (
    'GENERIC_MESSAGE'
-  ,'FR'
+  ,'F'
   ,'|MESSAGE|'  --Un texte entouré de | permet de définir une variable dans votre message
   ,'I'
 );
@@ -31,7 +31,7 @@ insert into business_messages (
 )
 values (
    'EMP_NULL_LAST_NAME'
-  ,'FR'
+  ,'F'
   ,'Le nom de famille doit être renseigné.'  --Un texte entouré de | permet de définir une variable dans votre message
   ,'E'
 );
